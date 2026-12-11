@@ -1,0 +1,1 @@
+Sửa lỗi và cải thiện độ ổn định cũng như hiệu năng.

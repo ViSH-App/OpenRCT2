@@ -1,0 +1,1 @@
+Buggfixar samt förbättringar av stabilitet och prestanda.
